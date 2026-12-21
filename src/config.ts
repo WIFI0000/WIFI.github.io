@@ -56,7 +56,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/profile.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "𝕎𝕀𝔽𝕀",
-	bio: "Fight it, or accept it. Fear it, or control it.",
+	bio: "Fight it, or accept it.\nFear it, or control it.",
 	links: [
 		{
 			name: "islab",
